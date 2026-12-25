@@ -5,14 +5,19 @@ NexCart is a full-stack e-commerce web application built using the MERN stack. I
 
  Home Page 
  <img width="1840" height="901" alt="Screenshot 2026-12-25 085237" src="https://github.com/user-attachments/assets/3667a44d-4ecd-496c-96cc-f038c8fb8956" />
+ 
  Products Page
  <img width="1900" height="910" alt="Screenshot 2026-12-25 085316" src="https://github.com/user-attachments/assets/1c232286-a8db-4ea3-946c-817061680262" />
- Product Details  
- <img src="Y<img width="1903" height="908" alt="Screenshot 2026-12-25 085432" src="https://github.com/user-attachments/assets/b37f31c5-0645-4cf2-9500-7f12dbceb282" />
+ Product Details
+ 
+<img width="1903" height="908" alt="Screenshot 2026-12-25 085432" src="https://github.com/user-attachments/assets/b37f31c5-0645-4cf2-9500-7f12dbceb282" />
 Cart & Checkout 
+
 <img src="<img width="1885" height="905" alt="Screenshot 2026-12-25 085531" src="https://github.com/user-attachments/assets/3710401a-4cf5-4d9c-8a9f-64d4942e3986" />
  Order Tracking
- <img src="<img width="1891" height="848" alt="Screenshot 2026-12-25 085603" src="https://github.com/user-attachments/assets/6ca13825-0b02-448b-a01a-bfa175e02e7b" />
+ 
+<img width="1891" height="848" alt="Screenshot 2026-12-25 085603" src="https://github.com/user-attachments/assets/6ca13825-0b02-448b-a01a-bfa175e02e7b" />
+
 ## 🚀 Features
 
 ### 👤 User Features
