@@ -125,21 +125,6 @@ NexCart supports:
 
 Razorpay is configured for testing. Use valid test credentials to test the payment workflow.
 
-## 🔒 Security
-
-- Environment variables are excluded from Git.
-- Passwords are securely hashed.
-- JWT-based authentication.
-- Role-based access for admin functionality.
-
-## 🌱 Future Enhancements
-
-- Advanced product recommendation system
-- Enhanced analytics and reporting
-- Improved mobile responsiveness
-- Production payment integration
-
-##
 
 ---
 
