@@ -3,19 +3,21 @@
 NexCart is a full-stack e-commerce web application built using the MERN stack. It provides a seamless online shopping experience with secure authentication, product management, cart and wishlist functionality, online payments, and order tracking.
 ## 📸 Application Screenshots
 
+## 📸 Application Screenshots
+
 | Home Page | Products Page |
 |:---:|:---:|
-| <img width="1840" height="901" alt="Screenshot 2026-12-25 085237" src="https://github.com/user-attachments/assets/406950fd-6d41-4734-a53e-a4206ee29288" />
-  | ![Uploading Screenshot 2026-12-25 085316.png…]()
- |
+| <img src="<img width="1840" height="901" alt="Screenshot 2026-12-25 085237" src="https://github.com/user-attachments/assets/6528b3f9-a49a-452d-9da9-c2c03de95d78" />
+" width="400"/> | <img src="![Uploading Screenshot 2026-12-25 085316.png…]()
+" width="400"/> |
 
 | Product Details | Cart & Checkout |
 |:---:|:---:|
-| ![Product Details](screenshots/product-details.png) | ![Cart](screenshots/cart-checkout.png) |
+| <img src="YOUR_PRODUCT_DETAILS_IMAGE_URL" width="400"/> | <img src="YOUR_CART_IMAGE_URL" width="400"/> |
 
 | Admin Dashboard |
 |:---:|
-| ![Admin Dashboard](screenshots/admin-dashboard.png) |
+| <img src="YOUR_ADMIN_IMAGE_URL" width="400"/> |
 
 ## 🚀 Features
 
