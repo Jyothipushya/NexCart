@@ -12,7 +12,7 @@ import { ProductProvider } from "./context/ProductContext";
 import { CartProvider } from "./context/CartContext";
 
 // Backend API URL
-export const server = "http://localhost:5000";
+export const server = "https://nexcart-backend-8mqf.onrender.com";
 
 // Product categories
 export const categories = [
